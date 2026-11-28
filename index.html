@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CWV Esquadrias | Qualidade e Precisão em Alumínio e Vidro Temperado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR DE CONTATO -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span>Curitiba e Região Metropolitana • Projetos Residenciais e Comerciais Sob Medida</span>
+      <div class="top-links">
+        <a href="https://wa.me/5541992648534" target="_blank" rel="noopener">WhatsApp: (41) 9264-8534</a>
+        <a href="https://instagram.com/cwvesquadrias" target="_blank" rel="noopener">@cwvesquadrias</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand" aria-label="CWV Esquadrias">
+        
+        <!-- ===================================================================
+             [1] COLOQUE A FOTO DO SEU LOGO AQUI (AO LADO DO TEXTO DA EMPRESA)
+             Salve sua imagem recortada na pasta "img/" como "logo-cwv.png"
+        ==================================================================== -->
+
+        <div class="brand-text">
+          <span class="brand-title">CWV</span>
+          <span class="brand-subtitle">ESQUADRIAS</span>
+          <span class="brand-tagline">QUALIDADE E PRECISÃO EM ALUMÍNIO</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#projetos" class="nav-link">Projetos & Estilos</a>
+        <a href="#diferenciais" class="nav-link">Diferenciais</a>
+        <a href="#clientes-satisfeitos" class="nav-link highlight-tab">Clientes Satisfeitos</a>
+        <a href="#orcamento" class="btn-nav">Solicitar Orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- BANNER PRINCIPAL (HERO) -->
+  <section class="hero" id="inicio">
+    <div class="hero-blueprint-grid"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge-tech">ALUMÍNIO DE ALTA PERFORMANCE & VIDRO TEMPERADO</span>
+        <h1>Soluções Completas em <span>Esquadrias Sob Medida</span></h1>
+        <p>
+          Projetos residenciais e comerciais de alto padrão com acabamento premium, vedação termoacústica e ferragens em Inox 304. Da fachada da sua loja ao conforto da sua casa.
+        </p>
+        <div class="hero-actions">
+          <a href="#orcamento" class="btn-primary">Solicitar Orçamento Agora</a>
+          <a href="#projetos" class="btn-secondary">Ver Estilos de Trabalho</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>8mm e 10mm</strong>
+            <span>Vidro Temperado Certificado</span>
+          </div>
+          <div class="metric">
+            <strong>Inox 304</strong>
+            <span>Ferragens de Alta Durabilidade</span>
+          </div>
+          <div class="metric">
+            <strong>100%</strong>
+            <span>Projetos Sob Medida</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="showcase-card">
+          <!-- ===================================================================
+               [2] COLOQUE AQUI A FOTO PRINCIPAL DO BANNER (EX: SOLUÇÕES COMPLETAS)
+          ==================================================================== -->
+          <img src="imagens/logocwv.jpeg" alt="Soluções Completas CWV Esquadrias" />
+          <div class="showcase-tag">Linha Comercial & Residencial</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 1: PROJETOS & ESTILOS DE TRABALHO (FOTOS ILUSTRATIVAS / FICHAS TÉCNICAS) -->
+  <section class="section catalog-section" id="projetos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">MODELOS E ESPECIFICAÇÕES</span>
+        <h2>Projetos & Estilos de Trabalho</h2>
+        <p>Conheça nossos modelos ilustrativos e padrões técnicos para fachadas comerciais, janelas residenciais e boxes sob medida.</p>
+      </div>
+
+      <!-- Filtros por Categoria -->
+      <div class="filter-tabs" role="tablist">
+        <button class="filter-btn active" data-filter="todos">Todos os Modelos</button>
+        <button class="filter-btn" data-filter="comercial">Linha Comercial & Fachadas</button>
+        <button class="filter-btn" data-filter="residencial">Linha Residencial & Janelas</button>
+        <button class="filter-btn" data-filter="box">Boxes & Vidros Especiais</button>
+      </div>
+
+      <!-- Grid de Modelos -->
+      <div class="catalog-grid" id="catalogGrid">
+
+        <!-- Modelo 1: Linha Comercial & Fachadas -->
+        <article class="product-card" data-category="comercial">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-fachada.jpg', 'Vitrines de Alto Impacto e Fachadas — Vidro Temperado 10mm e Perfil Preto ou Inox 304')">
+            <!-- ===================================================================
+                 [3] COLOQUE AQUI A FOTO DO ESTILO: LINHA COMERCIAL & FACHADAS
+            ==================================================================== -->
+            <img src="img/estilo-fachada.jpg" alt="Linha Comercial e Fachadas CWV" />
+            <span class="category-badge badge-gold">Linha Comercial</span>
+          </div>
+          <div class="product-body">
+            <h3>Vitrines de Alto Impacto e Fachadas</h3>
+            <p class="product-desc">Estrutura robusta em perfil preto ou Inox 304 com portas pivotantes e de correr para lojas e ambientes corporativos.</p>
+            <ul class="tech-specs">
+              <li><strong>Vidro:</strong> Temperado 10mm</li>
+              <li><strong>Perfil:</strong> Preto Fosco ou Inox 304</li>
+              <li><strong>Abertura:</strong> Porta Pivotante e Correr</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Fachada Comercial / Vitrine Sob Medida">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+        <!-- Modelo 2: Janela com Persiana Integrada -->
+        <article class="product-card" data-category="residencial">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-persiana.jpg', 'Janela com Persiana Integrada — Vedação Acústica e Térmica')">
+            <!-- ===================================================================
+                 [4] COLOQUE AQUI A FOTO DO ESTILO: JANELA COM PERSIANA INTEGRADA
+            ==================================================================== -->
+            <img src="img/estilo-persiana.jpg" alt="Janela de Correr com Persiana Integrada" />
+            <span class="category-badge badge-cyan">Linha Residencial</span>
+          </div>
+          <div class="product-body">
+            <h3>Janela com Persiana Integrada</h3>
+            <p class="product-desc">Conforto, segurança e controle total de luminosidade para dormitórios com vedação acústica e térmica.</p>
+            <ul class="tech-specs">
+              <li><strong>Tecnologia:</strong> Persiana Integrada</li>
+              <li><strong>Isolamento:</strong> Vedação Acústica e Térmica</li>
+              <li><strong>Material:</strong> Alumínio Branco ou Preto</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Janela com Persiana Integrada">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+        <!-- Modelo 3: Janela de Correr 4 Folhas -->
+        <article class="product-card" data-category="residencial">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-janela-4folhas.jpg', 'Janela de Correr 4 Folhas para Varanda Interna')">
+            <!-- ===================================================================
+                 [5] COLOQUE AQUI A FOTO DO ESTILO: JANELA DE CORRER 4 FOLHAS
+            ==================================================================== -->
+            <img src="img/estilo-janela-4folhas.jpg" alt="Janela de Correr 4 Folhas para Varanda Interna" />
+            <span class="category-badge badge-cyan">Linha Residencial</span>
+          </div>
+          <div class="product-body">
+            <h3>Janela de Correr 4 Folhas</h3>
+            <p class="product-desc">Amplitude visual e composição elegante para varandas internas e vãos residenciais amplos (2 móveis + 2 fixas).</p>
+            <ul class="tech-specs">
+              <li><strong>Vidro:</strong> 6mm Verde ou Incolor</li>
+              <li><strong>Ferragens:</strong> Roldanas reforçadas e fecho concha</li>
+              <li><strong>Estrutura:</strong> Alumínio reforçado</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Janela de Correr 4 Folhas">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+        <!-- Modelo 4: Janela de Correr 3 Folhas -->
+        <article class="product-card" data-category="residencial">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-janela-3folhas.jpg', 'Janela de Correr 3 Folhas para Sala Ampla')">
+            <!-- ===================================================================
+                 [6] COLOQUE AQUI A FOTO DO ESTILO: JANELA DE CORRER 3 FOLHAS
+            ==================================================================== -->
+            <img src="img/estilo-janela-3folhas.jpg" alt="Janela de Correr 3 Folhas para Sala Ampla" />
+            <span class="category-badge badge-cyan">Linha Residencial</span>
+          </div>
+          <div class="product-body">
+            <h3>Janela de Correr 3 Folhas</h3>
+            <p class="product-desc">Maior entrada de luz natural e ventilação cruzada para salas integradas e projetos modernos (2 móveis + 1 fixa).</p>
+            <ul class="tech-specs">
+              <li><strong>Vidro:</strong> 6mm Incolor</li>
+              <li><strong>Aplicação:</strong> Salas amplas e fachadas</li>
+              <li><strong>Acabamento:</strong> Alumínio reforçado</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Janela de Correr 3 Folhas">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+        <!-- Modelo 5: Box de Abrir com Uma Porta -->
+        <article class="product-card" data-category="box">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-box-abrir.jpg', 'Box de Abrir com Uma Porta — Acabamento Sofisticado')">
+            <!-- ===================================================================
+                 [7] COLOQUE AQUI A FOTO DO ESTILO: BOX DE ABRIR COM UMA PORTA
+            ==================================================================== -->
+            <img src="img/estilo-box-abrir.jpg" alt="Box de Abrir com Uma Porta" />
+            <span class="category-badge badge-gold">Linha Banho</span>
+          </div>
+          <div class="product-body">
+            <h3>Box de Abrir com Uma Porta</h3>
+            <p class="product-desc">Abertura tradicional com perfil preto elegante que transmite leveza visual e acesso amplo à área do banho.</p>
+            <ul class="tech-specs">
+              <li><strong>Diferencial:</strong> Acabamento sofisticado</li>
+              <li><strong>Indicação:</strong> Banheiros com espaço de giro</li>
+              <li><strong>Ferragens:</strong> Alta resistência à umidade</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Box de Abrir com Uma Porta">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+        <!-- Modelo 6: Box com Vidro Fumê -->
+        <article class="product-card" data-category="box">
+          <div class="product-img-wrapper" onclick="openLightbox('img/estilo-box-fume.jpg', 'Box com Vidro Fumê — Sofisticação e Privacidade')">
+            <!-- ===================================================================
+                 [8] COLOQUE AQUI A FOTO DO ESTILO: BOX COM VIDRO FUMÊ
+            ==================================================================== -->
+            <img src="img/estilo-box-fume.jpg" alt="Box com Vidro Fumê" />
+            <span class="category-badge badge-gold">Linha Banho</span>
+          </div>
+          <div class="product-body">
+            <h3>Box com Vidro Fumê</h3>
+            <p class="product-desc">Sofisticação e privacidade visual sem perder o apelo contemporâneo do vidro temperado e perfis escuros.</p>
+            <ul class="tech-specs">
+              <li><strong>Vidro:</strong> Temperado Fumê</li>
+              <li><strong>Estética:</strong> Presença visual marcante</li>
+              <li><strong>Indicação:</strong> Banheiros residenciais modernos</li>
+            </ul>
+            <button class="btn-quote-item" data-product="Box com Vidro Fumê">Orçar Este Modelo</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2: DIFERENCIAIS TÉCNICOS -->
+  <section class="section features-section" id="diferenciais">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon">📐</div>
+          <h3>Precisão Milimétrica</h3>
+          <p>Medição técnica no local e fabricação sob medida para encaixe perfeito e vedação segura.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🛡️</div>
+          <h3>Segurança e Norma Técnica</h3>
+          <p>Vidros temperados de 6mm, 8mm e 10mm e guarda-corpos com torres de alumínio reforçado.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">⚙️</div>
+          <h3>Ferragens Inox 304</h3>
+          <p>Componentes resistentes à oxidação, garantindo deslizamento suave e longa vida útil.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">✨</div>
+          <h3>Acabamento Premium</h3>
+          <p>Perfis em pintura eletrostática (Preto, Branco ou Inox) com estética limpa e valorização do imóvel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3 (ABA): CLIENTES SATISFEITOS & INSTALAÇÕES CONCLUÍDAS -->
+  <section class="section clients-section" id="clientes-satisfeitos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">PORTFÓLIO DE ENTREGAS & DEPOIMENTOS</span>
+        <h2>Clientes Satisfeitos</h2>
+        <p>Acompanhe nossas instalações concluídas e confira a avaliação de quem já contratou a CWV Esquadrias.</p>
+      </div>
+
+      <!-- Galeria de Instalações Concluídas -->
+      <div class="completed-installations">
+        <h3 class="subsection-title">Instalações Concluídas</h3>
+        <div class="gallery-grid">
+
+          <!-- Instalação Concluída 1 -->
+          <div class="gallery-item" onclick="openLightbox('img/concluida-1.jpg', 'Guarda-Corpo Panorâmico — Vidro temperado com torres em alumínio preto fosco')">
+            <!-- ===================================================================
+                 [9] COLOQUE AQUI A FOTO DA INSTALAÇÃO CONCLUÍDA 1
+            ==================================================================== -->
+            <img src="img/concluida-1.jpg" alt="Instalação concluída de guarda-corpo panorâmico" />
+            <div class="gallery-overlay">
+              <span class="status-badge">✔ Instalação Concluída</span>
+              <h4>Guarda-Corpo Panorâmico</h4>
+              <p>Vidro temperado com torres em alumínio preto fosco</p>
+            </div>
+          </div>
+
+          <!-- Instalação Concluída 2 -->
+          <div class="gallery-item" onclick="openLightbox('img/concluida-2.jpg', 'Guarda-Corpo de Sacada — Fixação reforçada em granito com corrimão superior preto')">
+            <!-- ===================================================================
+                 [10] COLOQUE AQUI A FOTO DA INSTALAÇÃO CONCLUÍDA 2
+            ==================================================================== -->
+            <img src="img/concluida-2.jpg" alt="Instalação concluída de guarda-corpo em sacada" />
+            <div class="gallery-overlay">
+              <span class="status-badge">✔ Instalação Concluída</span>
+              <h4>Guarda-Corpo de Sacada</h4>
+              <p>Fixação reforçada em granito com corrimão superior preto</p>
+            </div>
+          </div>
+
+          <!-- Instalação Concluída 3 -->
+          <div class="gallery-item" onclick="openLightbox('img/concluida-3.jpg', 'Varanda Lateral em Vidro — Alinhamento preciso e segurança para áreas altas')">
+            <!-- ===================================================================
+                 [11] COLOQUE AQUI A FOTO DA INSTALAÇÃO CONCLUÍDA 3
+            ==================================================================== -->
+            <img src="img/concluida-3.jpg" alt="Instalação concluída de varanda lateral em vidro" />
+            <div class="gallery-overlay">
+              <span class="status-badge">✔ Instalação Concluída</span>
+              <h4>Varanda Lateral em Vidro</h4>
+              <p>Alinhamento preciso e segurança para áreas altas</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Área de Avaliações + Formulário para o Cliente Avaliar -->
+      <div class="reviews-wrapper">
+        <div class="reviews-list-container">
+          <div class="reviews-summary">
+            <div>
+              <h3>Avaliações dos Clientes</h3>
+              <p class="rating-overview">
+                <span class="stars-gold">★★★★★</span>
+                <strong id="averageRating">5.0</strong> de 5 (<span id="totalReviews">3</span> avaliações)
+              </p>
+            </div>
+          </div>
+
+          <div class="reviews-cards" id="reviewsContainer">
+            <!-- Preenchido automaticamente pelo script.js -->
+          </div>
+        </div>
+
+        <!-- Formulário Interativo para o Cliente Avaliar o Serviço -->
+        <div class="review-form-card">
+          <h3>Avalie Nosso Serviço</h3>
+          <p>Fez uma instalação com a CWV Esquadrias? Deixe sua nota e comentário!</p>
+
+          <form id="reviewForm">
+            <div class="form-group">
+              <label for="clientName">Seu Nome *</label>
+              <input type="text" id="clientName" placeholder="Ex: Carlos Eduardo" required />
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType">Serviço Realizado *</label>
+              <select id="serviceType" required>
+                <option value="">Selecione o serviço...</option>
+                <option value="Guarda-Corpo em Vidro Temperado">Guarda-Corpo em Vidro Temperado</option>
+                <option value="Janela de Correr / Persiana Integrada">Janela de Correr / Persiana Integrada</option>
+                <option value="Fachada Comercial / Vitrine">Fachada Comercial / Vitrine</option>
+                <option value="Box para Banheiro">Box para Banheiro</option>
+                <option value="Projeto Completo Sob Medida">Projeto Completo Sob Medida</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Sua Nota *</label>
+              <div class="star-rating-input" id="starInput">
+                <span data-value="1" class="star active">★</span>
+                <span data-value="2" class="star active">★</span>
+                <span data-value="3" class="star active">★</span>
+                <span data-value="4" class="star active">★</span>
+                <span data-value="5" class="star active">★</span>
+              </div>
+              <input type="hidden" id="ratingValue" value="5" />
+            </div>
+
+            <div class="form-group">
+              <label for="clientComment">Seu Depoimento *</label>
+              <textarea id="clientComment" rows="4" placeholder="Conte como foi o atendimento, prazo e acabamento da instalação..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary full-width">Publicar Avaliação</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4: ORÇAMENTO RÁPIDO WHATSAPP -->
+  <section class="section quote-section" id="orcamento">
+    <div class="container quote-grid">
+      <div class="quote-info">
+        <span class="section-kicker">ATENDIMENTO DIRETO</span>
+        <h2>Solicite Seu Orçamento Agora</h2>
+        <p>Envie as medidas aproximadas ou o modelo desejado. Nossa equipe técnica retorna rapidamente pelo WhatsApp.</p>
+
+        <div class="contact-cards">
+          <a href="https://wa.me/5541992648534" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <strong>WhatsApp Comercial</strong>
+              <span>(41) 9264-8534</span>
+            </div>
+          </a>
+          <a href="https://instagram.com/cwvesquadrias" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">📸</span>
+            <div>
+              <strong>Instagram Oficial</strong>
+              <span>@cwvesquadrias</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <form class="quote-form" id="quoteForm">
+        <h3>Orçamento Rápido via WhatsApp</h3>
+        <div class="form-group">
+          <label for="quoteName">Seu Nome *</label>
+          <input type="text" id="quoteName" placeholder="Digite seu nome" required />
+        </div>
+        <div class="form-group">
+          <label for="quoteService">Produto / Modelo de Interesse *</label>
+          <input type="text" id="quoteService" placeholder="Ex: Janela 4 folhas, Guarda-corpo, Fachada..." required />
+        </div>
+        <div class="form-group">
+          <label for="quoteDimensions">Medidas Aproximadas ou Detalhes</label>
+          <textarea id="quoteDimensions" rows="3" placeholder="Ex: Vão de 2,40m x 1,20m, perfil preto, bairro..."></textarea>
+        </div>
+        <button type="submit" class="btn-whatsapp full-width">Enviar Pedido no WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <strong>CWV ESQUADRIAS</strong>
+        <p>Qualidade e precisão em alumínio e vidro temperado. Projetos residenciais e comerciais sob medida.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos & Estilos</a>
+        <a href="#clientes-satisfeitos">Clientes Satisfeitos</a>
+        <a href="#orcamento">Orçamento</a>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 CWV Esquadrias • WhatsApp: (41) 9264-8534 • @cwvesquadrias</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL LIGHTBOX PARA AMPLIAR FOTOS -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightboxImg" src="" alt="Visualização CWV Esquadrias" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+     <!-- BANNER DE COOKIES (LGPD) -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Aviso de Cookies">
+    ...
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
